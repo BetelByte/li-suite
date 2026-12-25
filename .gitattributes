@@ -1,0 +1,5 @@
+# Keep the supplied preset byte-for-byte, including its line endings.
+downloads/*.json -text
+*.jpg binary
+*.jpeg binary
+*.png binary

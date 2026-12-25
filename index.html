@@ -1,62 +1,386 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#eff9ff">
-  <meta name="description" content="Get Sluushi’s Li-Prompt v5 for Lumiverse. Add the optional Li-Tracker journal, compare scan costs, and see the tools in chat.">
-  <title>Sluushi’s Li-Suite · A Lumiverse field guide</title>
-  <link rel="icon" href="assets/sluushi.png" type="image/png">
-  <link rel="stylesheet" href="guide.css">
-</head>
-<body id="top">
-  <a class="skip" href="#content">Skip to content</a>
-  <header class="mast"><div class="wrap mast-inner">
-    <a class="brand" href="#top" aria-label="Li-Suite field guide, back to top"><span class="brand-stamp" aria-hidden="true">Li</span><span>Li-Suite <small>Field guide</small></span></a>
-    <nav aria-label="Field guide"><a href="#kit">The kit</a><a href="#setup">Setup</a><a href="#gallery">Gallery</a></nav>
-  </div></header>
-  <main id="content" tabindex="-1">
-    <section class="hero" aria-labelledby="page-title"><div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow hero-label"><span class="status-dot" aria-hidden="true"></span> Toolkit for Lumiverse</p>
-        <h1 id="page-title"><span>Sluushi’s </span>Li-Suite<span class="title-dot" aria-hidden="true">.</span></h1>
-        <p class="lede">Shape the way a story reads with <strong>Li-Prompt</strong>. Keep a journal of what changes between replies with <strong>Li-Tracker</strong>.</p>
-        <div class="actions"><a class="button primary" href="downloads/li-prompt-modular-v5.json" download>Download preset <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/BetelByte/li-tracker">Extension repo <span aria-hidden="true">↗</span></a></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eff9ff" />
+    <meta
+      name="description"
+      content="Get Sluushi’s Li-Prompt v5 for Lumiverse. Add the optional Li-Tracker journal, compare scan costs, and see the tools in chat."
+    />
+    <title>Sluushi’s Li-Suite · A Lumiverse field guide</title>
+    <link rel="icon" href="assets/sluushi.png" type="image/png" />
+    <link rel="stylesheet" href="guide.css" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a
+          class="brand"
+          href="#top"
+          aria-label="Li-Suite field guide, back to top"
+          ><span class="brand-stamp" aria-hidden="true">Li</span
+          ><span>Li-Suite <small>Field guide</small></span></a
+        >
+        <nav aria-label="Field guide">
+          <a href="#kit">The kit</a><a href="#setup">Setup</a
+          ><a href="#gallery">Gallery</a>
+        </nav>
       </div>
-      <figure class="cover"><img src="assets/li-suite-cover.jpeg" alt="Sluushi’s Li-Suite cover: a cherry-and-blue slush mascot rests beside the illustrated title." width="1360" height="768" fetchpriority="high"><figcaption><span class="reg" aria-hidden="true">✦</span> Cover art <span class="cover-rule"></span> Li-Suite / 01</figcaption></figure>
-    </div></section>
-
-    <section id="kit" class="section wrap" aria-labelledby="kit-title">
-      <p class="eyebrow"><span class="folio">01</span> Suite contents</p><h2 id="kit-title">Inside the kit<span class="punct">.</span></h2>
-      <div class="kit-list">
-        <article class="kit-item"><div class="tool-head"><span class="tool-type">Writing preset</span><span class="version">v5</span></div><h3>Li-Prompt</h3><p>Choose how Lumiverse writes: roleplay, story, chat, or game. Adjust the point of view, reply length, and formatting in the modular preset.</p><p class="kit-foot"><b>Works on its own.</b> No extension needed.</p></article>
-        <article class="kit-item tracker"><div class="tool-head"><span class="tool-type">Spindle extension</span><span class="version">0.3.1</span></div><h3>Li-Tracker</h3><p>Keep scene details, outfits, relationships, and plot threads in a journal for each chat. Add choice cards when you want branching replies.</p><p class="kit-foot"><b>Optional companion.</b> Works with other presets, too.</p></article>
-      </div>
-      <aside class="note"><img src="assets/sluushi.png" width="1280" height="720" loading="lazy" alt=""><div><p class="speaker">Sluushi <span>/ Field note</span></p><p>Start with the preset for a single scene. Add the journal when you want to carry details, like a change of clothes, into the next reply.</p></div></aside>
-    </section>
-
-    <section id="setup" class="setup section" aria-labelledby="setup-title"><div class="wrap">
-      <p class="eyebrow"><span class="folio">02</span> Setup guide</p><h2 id="setup-title">Bring it into chat<span class="punct">.</span></h2>
-      <div class="instructions"><section class="recipe" aria-labelledby="preset-title"><div class="recipe-head"><p class="eyebrow">A / Preset file</p><h3 id="preset-title">Import Li-Prompt</h3></div>
-        <ol><li><a href="downloads/li-prompt-modular-v5.json" download>Download the v5 preset JSON</a>. Keep the file as it is.</li><li>In Lumiverse, open <b>Presets → Import</b>. Choose the downloaded JSON file.</li><li>Open your chat. In the preset selector, choose <b>Sluushi’s Li-prompt (Modular v5)</b>. You can start writing here.</li></ol></section>
-        <section class="recipe" aria-labelledby="extension-title"><div class="recipe-head"><p class="eyebrow">B / Optional extension</p><h3 id="extension-title">Install Li-Tracker</h3></div>
-        <ol><li>As the instance owner in <b>Lumiverse 1.3.0 or later</b>, open <b>Spindle / Extensions → Install from Source</b>.</li><li>Enter the repository URL and select branch <code>main</code>. Use the repository, not a ZIP file.<a class="repo-url" href="https://github.com/BetelByte/li-tracker">https://github.com/BetelByte/li-tracker</a></li><li>Review permissions. Tracking needs <code>chats</code> and <code>chat_mutation</code>. Leave <code>generation</code> off during setup to avoid side-model calls.</li><li>Enable the extension. Open <b>Li-Tracker → Settings → Scanning</b> and choose a mode below. For side scans, select a text connection and grant <code>generation</code>.</li><li>Try a disposable chat. Get a new assistant reply. Harvest needs a reply with supported tags. Tap the compass or use <b>Extras → Open Li-Tracker journal</b> to check the result.</li></ol></section>
-      </div>
-      <section class="scan" aria-labelledby="scan-title"><div class="scan-intro"><p class="eyebrow">Tracker settings</p><h3 id="scan-title">Choose a scan mode</h3><p>Tracking starts on in a new install. <b>Both</b> is the default. Side scans use your text connection; no provider access is included.</p></div>
-        <dl class="modes"><div><dt>Harvest <span class="cost">No extra scan call</span></dt><dd>Reads tags already in a reply, such as <code>&lt;scene&gt;</code> or <code>&lt;dashboard&gt;</code>. Plain prose does not fill the journal. Tags still use main-reply tokens.</dd></div><div><dt>Sidecar <span class="cost bill">Uses provider credits¹</span></dt><dd>Asks a separate text model to update the journal from chat context.</dd></div><div><dt>Both <span class="cost bill">Uses provider credits¹</span></dt><dd>Reads tags first, then calls the side model even if it found tags.</dd></div></dl>
-        <p class="fineprint">¹ Side calls can incur charges on a metered connection. A full scan can send the entire chat and make several requests.</p>
+    </header>
+    <main id="content" tabindex="-1">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow hero-label">
+              <span class="status-dot" aria-hidden="true"></span> Toolkit for
+              Lumiverse
+            </p>
+            <h1 id="page-title">
+              <span>Sluushi’s </span>Li-Suite<span
+                class="title-dot"
+                aria-hidden="true"
+                >.</span
+              >
+            </h1>
+            <p class="lede">
+              Shape the way a story reads with <strong>Li-Prompt</strong>. Keep
+              a journal of what changes between replies with
+              <strong>Li-Tracker</strong>.
+            </p>
+            <div class="actions">
+              <a
+                class="button primary"
+                href="downloads/li-prompt-modular-v5.json"
+                download
+                >Download preset <span aria-hidden="true">↓</span></a
+              ><a
+                class="button secondary"
+                href="https://github.com/BetelByte/li-tracker"
+                >Extension repo <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+          <figure class="cover">
+            <img
+              src="assets/li-suite-cover.jpeg"
+              alt="Sluushi’s Li-Suite cover: a cherry-and-blue slush mascot rests beside the illustrated title."
+              width="1360"
+              height="768"
+              fetchpriority="high"
+            />
+            <figcaption>
+              <span class="reg" aria-hidden="true">✦</span> Cover art
+              <span class="cover-rule"></span> Li-Suite / 01
+            </figcaption>
+          </figure>
+        </div>
       </section>
-      <div class="settings-notes"><details><summary>What leaves my chat?</summary><div><p>Sidecar and Both can send chat text, card excerpts, and previous state to your selected text provider. The journal stores state on the Lumiverse server.</p><p>To include that state in the main reply, use <code>{{li_tracker}}</code> <em>or</em> auto-injection, not both. Either can send secrets to the main provider, even in Harvest mode.</p></div></details><details><summary>How do optional images work?</summary><div><p>Automatic images are off by default. In <b>Li-Tracker → Images</b>, bind an image profile, check its destination, pick an interval, preview the prompt, then enable automatic images.</p><p>The default interval is 4 new normal assistant replies. A 5-minute cooldown and a limit of 5 attempts per account and chat apply. Failed attempts count. Image requests can cost credits even with Harvest. Pausing does not cancel a request already sent.</p><p>For a manual image, review the prompt before choosing <b>Generate</b>. Turn off <b>Enhance prompt on generate</b> to avoid a separate text-model request.</p></div></details></div>
-    </div></section>
 
-    <section id="gallery" class="section wrap" aria-labelledby="gallery-title"><p class="eyebrow"><span class="folio">03</span> Interface plates</p><h2 id="gallery-title">In the journal<span class="punct">.</span></h2><p class="section-intro">Three views from Lumiverse. Open an original to read it at full size.</p>
-      <div class="plates">
-        <figure><div class="mount"><img src="assets/overview.jpg" width="720" height="1443" loading="lazy" alt="Li-Tracker Overview with sections for the scene, weather, and wardrobe."></div><figcaption><span class="eyebrow">Fig. 01 / Journal</span><h3>Overview</h3><p>See the latest facts from each enabled tracker in one place.</p><a href="assets/overview.jpg" aria-label="Enlarge Overview screenshot">Enlarge original <span aria-hidden="true">↗</span></a></figcaption></figure>
-        <figure><div class="mount"><img src="assets/chat.jpg" width="720" height="1563" loading="lazy" alt="A Lumiverse chat with a floating scene summary and compass button."></div><figcaption><span class="eyebrow">Fig. 02 / Chat</span><h3>Scene at a glance</h3><p>Check the scene summary without leaving the reply. The compass opens the journal.</p><a href="assets/chat.jpg" aria-label="Enlarge Chat interface screenshot">Enlarge original <span aria-hidden="true">↗</span></a></figcaption></figure>
-        <figure><div class="mount"><img src="assets/choices.jpg" width="720" height="1505" loading="lazy" alt="An inline Choose Your Path card with four options and a Choices button above the composer."></div><figcaption><span class="eyebrow">Fig. 03 / Choices</span><h3>Choose your path</h3><p>Enable CYOA to show choice cards in tagged replies. Select an option, then send it.</p><a href="assets/choices.jpg" aria-label="Enlarge Choose your path screenshot">Enlarge original <span aria-hidden="true">↗</span></a></figcaption></figure>
+      <section id="kit" class="section wrap" aria-labelledby="kit-title">
+        <p class="eyebrow"><span class="folio">01</span> Suite contents</p>
+        <h2 id="kit-title">Inside the kit<span class="punct">.</span></h2>
+        <div class="kit-list">
+          <article class="kit-item">
+            <div class="tool-head">
+              <span class="tool-type">Writing preset</span
+              ><span class="version">v5</span>
+            </div>
+            <h3>Li-Prompt</h3>
+            <p>
+              Choose how Lumiverse writes: roleplay, story, chat, or game.
+              Adjust the point of view, reply length, and formatting in the
+              modular preset.
+            </p>
+            <p class="kit-foot">
+              <b>Works on its own.</b> No extension needed.
+            </p>
+          </article>
+          <article class="kit-item tracker">
+            <div class="tool-head">
+              <span class="tool-type">Spindle extension</span
+              ><span class="version">0.3.1</span>
+            </div>
+            <h3>Li-Tracker</h3>
+            <p>
+              Keep scene details, outfits, relationships, and plot threads in a
+              journal for each chat. Add choice cards when you want branching
+              replies.
+            </p>
+            <p class="kit-foot">
+              <b>Optional companion.</b> Works with other presets, too.
+            </p>
+          </article>
+        </div>
+        <aside class="note">
+          <img
+            src="assets/sluushi.png"
+            width="1280"
+            height="720"
+            loading="lazy"
+            alt=""
+          />
+          <div>
+            <p class="speaker">Sluushi <span>/ Field note</span></p>
+            <p>
+              Start with the preset for a single scene. Add the journal when you
+              want to carry details, like a change of clothes, into the next
+              reply.
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="setup" class="setup section" aria-labelledby="setup-title">
+        <div class="wrap">
+          <p class="eyebrow"><span class="folio">02</span> Setup guide</p>
+          <h2 id="setup-title">
+            Bring it into chat<span class="punct">.</span>
+          </h2>
+          <div class="instructions">
+            <section class="recipe" aria-labelledby="preset-title">
+              <div class="recipe-head">
+                <p class="eyebrow">A / Preset file</p>
+                <h3 id="preset-title">Import Li-Prompt</h3>
+              </div>
+              <ol>
+                <li>
+                  <a href="downloads/li-prompt-modular-v5.json" download
+                    >Download the v5 preset JSON</a
+                  >. Keep the file as it is.
+                </li>
+                <li>
+                  In Lumiverse, open <b>Presets → Import</b>. Choose the
+                  downloaded JSON file.
+                </li>
+                <li>
+                  Open your chat. In the preset selector, choose
+                  <b>Sluushi’s Li-prompt (Modular v5)</b>. You can start writing
+                  here.
+                </li>
+              </ol>
+            </section>
+            <section class="recipe" aria-labelledby="extension-title">
+              <div class="recipe-head">
+                <p class="eyebrow">B / Optional extension</p>
+                <h3 id="extension-title">Install Li-Tracker</h3>
+              </div>
+              <ol>
+                <li>
+                  As the instance owner in <b>Lumiverse 1.3.0 or later</b>, open
+                  <b>Spindle / Extensions → Install from Source</b>.
+                </li>
+                <li>
+                  Enter the repository URL and select branch <code>main</code>.
+                  Use the repository, not a ZIP file.<a
+                    class="repo-url"
+                    href="https://github.com/BetelByte/li-tracker"
+                    >https://github.com/BetelByte/li-tracker</a
+                  >
+                </li>
+                <li>
+                  Review permissions. Tracking needs <code>chats</code> and
+                  <code>chat_mutation</code>. Leave <code>generation</code> off
+                  during setup to avoid side-model calls.
+                </li>
+                <li>
+                  Enable the extension. Open
+                  <b>Li-Tracker → Settings → Scanning</b> and choose a mode
+                  below. For side scans, select a text connection and grant
+                  <code>generation</code>.
+                </li>
+                <li>
+                  Try a disposable chat. Get a new assistant reply. Harvest
+                  needs a reply with supported tags. Tap the compass or use
+                  <b>Extras → Open Li-Tracker journal</b> to check the result.
+                </li>
+              </ol>
+            </section>
+          </div>
+          <section class="scan" aria-labelledby="scan-title">
+            <div class="scan-intro">
+              <p class="eyebrow">Tracker settings</p>
+              <h3 id="scan-title">Choose a scan mode</h3>
+              <p>
+                Tracking starts on in a new install. <b>Both</b> is the default.
+                Side scans use your text connection; no provider access is
+                included.
+              </p>
+            </div>
+            <dl class="modes">
+              <div>
+                <dt>Harvest <span class="cost">No extra scan call</span></dt>
+                <dd>
+                  Reads tags already in a reply, such as
+                  <code>&lt;scene&gt;</code> or <code>&lt;dashboard&gt;</code>.
+                  Plain prose does not fill the journal. Tags still use
+                  main-reply tokens.
+                </dd>
+              </div>
+              <div>
+                <dt>
+                  Sidecar <span class="cost bill">Uses provider credits¹</span>
+                </dt>
+                <dd>
+                  Asks a separate text model to update the journal from chat
+                  context.
+                </dd>
+              </div>
+              <div>
+                <dt>
+                  Both <span class="cost bill">Uses provider credits¹</span>
+                </dt>
+                <dd>
+                  Reads tags first, then calls the side model even if it found
+                  tags.
+                </dd>
+              </div>
+            </dl>
+            <p class="fineprint">
+              ¹ Side calls can incur charges on a metered connection. A full
+              scan can send the entire chat and make several requests.
+            </p>
+          </section>
+          <div class="settings-notes">
+            <details>
+              <summary>What leaves my chat?</summary>
+              <div>
+                <p>
+                  Sidecar and Both can send chat text, card excerpts, and
+                  previous state to your selected text provider. The journal
+                  stores state on the Lumiverse server.
+                </p>
+                <p>
+                  To include that state in the main reply, use
+                  <code>{{li_tracker}}</code> <em>or</em> auto-injection, not
+                  both. Either can send secrets to the main provider, even in
+                  Harvest mode.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>How do optional images work?</summary>
+              <div>
+                <p>
+                  Automatic images are off by default. In
+                  <b>Li-Tracker → Images</b>, bind an image profile, check its
+                  destination, pick an interval, preview the prompt, then enable
+                  automatic images.
+                </p>
+                <p>
+                  The default interval is 4 new normal assistant replies. A
+                  5-minute cooldown and a limit of 5 attempts per account and
+                  chat apply. Failed attempts count. Image requests can cost
+                  credits even with Harvest. Pausing does not cancel a request
+                  already sent.
+                </p>
+                <p>
+                  For a manual image, review the prompt before choosing
+                  <b>Generate</b>. Turn off <b>Enhance prompt on generate</b> to
+                  avoid a separate text-model request.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="gallery"
+        class="section wrap"
+        aria-labelledby="gallery-title"
+      >
+        <p class="eyebrow"><span class="folio">03</span> Interface plates</p>
+        <h2 id="gallery-title">In the journal<span class="punct">.</span></h2>
+        <p class="section-intro">
+          Three views from Lumiverse. Open an original to read it at full size.
+        </p>
+        <div class="plates">
+          <figure>
+            <div class="mount">
+              <img
+                src="assets/overview.jpg"
+                width="720"
+                height="1443"
+                loading="lazy"
+                alt="Li-Tracker Overview with sections for the scene, weather, and wardrobe."
+              />
+            </div>
+            <figcaption>
+              <span class="eyebrow">Fig. 01 / Journal</span>
+              <h3>Overview</h3>
+              <p>
+                See the latest facts from each enabled tracker in one place.
+              </p>
+              <a
+                href="assets/overview.jpg"
+                aria-label="Enlarge Overview screenshot"
+                >Enlarge original <span aria-hidden="true">↗</span></a
+              >
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="mount">
+              <img
+                src="assets/chat.jpg"
+                width="720"
+                height="1563"
+                loading="lazy"
+                alt="A Lumiverse chat with a floating scene summary and compass button."
+              />
+            </div>
+            <figcaption>
+              <span class="eyebrow">Fig. 02 / Chat</span>
+              <h3>Scene at a glance</h3>
+              <p>
+                Check the scene summary without leaving the reply. The compass
+                opens the journal.
+              </p>
+              <a
+                href="assets/chat.jpg"
+                aria-label="Enlarge Chat interface screenshot"
+                >Enlarge original <span aria-hidden="true">↗</span></a
+              >
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="mount">
+              <img
+                src="assets/choices.jpg"
+                width="720"
+                height="1505"
+                loading="lazy"
+                alt="An inline Choose Your Path card with four options and a Choices button above the composer."
+              />
+            </div>
+            <figcaption>
+              <span class="eyebrow">Fig. 03 / Choices</span>
+              <h3>Choose your path</h3>
+              <p>
+                Enable CYOA to show choice cards in tagged replies. Select an
+                option, then send it.
+              </p>
+              <a
+                href="assets/choices.jpg"
+                aria-label="Enlarge Choose your path screenshot"
+                >Enlarge original <span aria-hidden="true">↗</span></a
+              >
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <div>
+          <strong>Sluushi’s Li-Suite</strong>
+          <p>
+            Optional preset framing draws on Sola V5.1 and Deus Ex Machina V5.
+          </p>
+        </div>
+        <a href="#top">Back to top ↑</a>
       </div>
-    </section>
-  </main>
-  <footer><div class="wrap footer-inner"><div><strong>Sluushi’s Li-Suite</strong><p>Optional preset framing draws on Sola V5.1 and Deus Ex Machina V5.</p></div><a href="#top">Back to top ↑</a></div></footer>
-</body>
+    </footer>
+  </body>
 </html>

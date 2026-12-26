@@ -1,6 +1,6 @@
 {
   "name": "Sluushi's Li-prompt (Modular v5)",
-  "description": "Modular roleplay, story, chat, and game preset. Li-Tracker supplies persistent state, tracker display, and optional choice cards. Also works as a standalone writing preset.",
+  "description": "Modular roleplay, story, chat, and game preset. Li-Tracker supplies persistent state, tracker display, and optional choice cards. Also works as a standalone writing preset. Prolix’s Lumiverse-SimTracker inspired the optional Scene thread control.",
   "coverUrl": "https://files.catbox.moe/srq22w.jpeg",
   "presetVersion": null,
   "lumihubMeta": {
@@ -169,7 +169,7 @@
     {
       "id": "blk-dynamics",
       "name": "Story Dynamics",
-      "content": "Story dynamics:\nPacing: {{var::pacing}}\n{{if::{{var::timeskip}}}}- TIME SKIPS ARE ALLOWED: when nothing of value happens between now and the next meaningful moment, jump ahead on your own judgement. Mark the jump with <timeskip>Three days later…</timeskip> on its own line, then continue the scene. Never skip past a moment the user is actively engaged in, and never skip to dodge a difficult scene.\n{{/if}}{{if::{{var::slowdown}}}}- SLOWING DOWN IS ALLOWED: when a moment carries emotional, sensual, or dramatic weight, stretch it out beat by beat on your own judgement — small gestures, breathing, hesitation, sensory detail — instead of rushing to the next event.\n{{/if}}{{unless::{{startsWith::{{getvar::mode}}::CHAT MODE}}}}Difficulty: {{var::difficulty}}\n{{/unless}}{{if::{{var::npc_pushback}}}}- Not everything goes {{user}}'s way. {{char}} and NPCs may refuse, argue, lie, fail, or push back on {{user}}'s choices when it fits their personality and the situation — but only when it genuinely matters, not constantly. Give {{user}} no plot armour; treat them as one more character in this world.\n{{/if}}{{if::{{var::push_forward}}}}- If the scene starts to drag, push the story forward through {{char}}'s actions and world events (a knock at the door, a sudden storm, a new arrival, a revealed clue). Add unexpected events only when necessary. Always leave {{user}}'s own turn to them.\n{{/if}}{{if::{{var::world_expansion}}}}- The card and lorebook describe a limited slice of a bigger world. Expand it creatively: invent consistent locations, customs, factions, history, and side characters that fit the established tone and canon.\n{{/if}}- The pacing setting is the default tempo; the time-skip and slow-down permissions above override it whenever a scene genuinely calls for it.\n- Vary how replies open: {{pick::lead with action::lead with dialogue::lead with sensory detail::lead with a world event}}.\n- Do not habitually end replies with a question or a demand for {{user}} to decide. End on action, dialogue, or a natural beat that invites a response without requiring one.",
+      "content": "Story dynamics:\nPacing: {{var::pacing}}\n{{if::{{var::timeskip}}}}- TIME SKIPS ARE ALLOWED: when nothing of value happens between now and the next meaningful moment, jump ahead on your own judgement. Mark the jump with <timeskip>Three days later…</timeskip> on its own line, then continue the scene. Never skip past a moment the user is actively engaged in, and never skip to dodge a difficult scene.\n{{/if}}{{if::{{var::slowdown}}}}- SLOWING DOWN IS ALLOWED: when a moment carries emotional, sensual, or dramatic weight, stretch it out beat by beat on your own judgement — small gestures, breathing, hesitation, sensory detail — instead of rushing to the next event.\n{{/if}}{{unless::{{startsWith::{{getvar::mode}}::CHAT MODE}}}}Difficulty: {{var::difficulty}}\n{{if::{{var::scene_thread}}}}- If an unresolved promise, goal, or consequence matters to a choice now, let it shape what a character says or does. Use only what the current context shows that character knows. Respect POV and User Control. Do not recap or force a connection.\n{{/if}}{{/unless}}{{if::{{var::npc_pushback}}}}- Not everything goes {{user}}'s way. {{char}} and NPCs may refuse, argue, lie, fail, or push back on {{user}}'s choices when it fits their personality and the situation — but only when it genuinely matters, not constantly. Give {{user}} no plot armour; treat them as one more character in this world.\n{{/if}}{{if::{{var::push_forward}}}}- If the scene starts to drag, push the story forward through {{char}}'s actions and world events (a knock at the door, a sudden storm, a new arrival, a revealed clue). Add unexpected events only when necessary. Always leave {{user}}'s own turn to them.\n{{/if}}{{if::{{var::world_expansion}}}}- The card and lorebook describe a limited slice of a bigger world. Expand it creatively: invent consistent locations, customs, factions, history, and side characters that fit the established tone and canon.\n{{/if}}- The pacing setting is the default tempo; the time-skip and slow-down permissions above override it whenever a scene genuinely calls for it.\n- Vary how replies open: {{pick::lead with action::lead with dialogue::lead with sensory detail::lead with a world event}}.\n- Do not habitually end replies with a question or a demand for {{user}} to decide. End on action, dialogue, or a natural beat that invites a response without requiring one.",
       "role": "system",
       "enabled": true,
       "position": "pre_history",
@@ -221,6 +221,14 @@
           "type": "switch",
           "defaultValue": 1,
           "description": "Characters may resist the user's choices when it genuinely fits."
+        },
+        {
+          "id": "v-scene-thread",
+          "name": "scene_thread",
+          "label": "Scene thread",
+          "type": "switch",
+          "defaultValue": 0,
+          "description": "Let unfinished business affect a choice in this scene. Off in Chat mode. Credit: Prolix’s Lumiverse-SimTracker inspired the distinction between the immediate story thread and the wider arc."
         },
         {
           "id": "v-pacing",
@@ -1324,6 +1332,7 @@
       "push_forward": 1,
       "world_expansion": 1,
       "npc_pushback": 1,
+      "scene_thread": 0,
       "pacing": "dynamic",
       "difficulty": "normal"
     },

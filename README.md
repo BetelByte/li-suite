@@ -4,10 +4,10 @@ Static field guide for **Li-Prompt (Modular v5)** and the optional **Li-Tracker 
 
 ## Files
 
-- `index.html` — kit overview, separate installation instructions, scan costs, optional image settings, and captioned interface gallery.
+- `index.html` — kit overview, separate installation instructions, a [preset changelog](https://betelbyte.github.io/li-suite/#preset-changelog), scan costs, optional image settings, and captioned interface gallery.
 - `guide.css` — local, responsive stylesheet.
 - `assets/` — supplied Li-Suite cover, Sluushi icon, and 3 original screenshots. Gallery enlarge links open the original images.
-- `downloads/li-prompt-modular-v5.json` — the ready-to-import preset. The download uses a URL-safe filename; its contents are unchanged.
+- `downloads/li-prompt-modular-v5.json` — the ready-to-import preset. The v5 download keeps its URL-safe filename across preset patches.
 - `.nojekyll` — serve the files as supplied from the publishing branch.
 
 The extension is **not** bundled. Its install source is <https://github.com/BetelByte/li-tracker> on `main`. Lumiverse 1.3.0 or later is required for the extension. The preset does not require the extension.
@@ -34,10 +34,10 @@ python3 -m json.tool downloads/li-prompt-modular-v5.json > /dev/null
 sha256sum downloads/li-prompt-modular-v5.json
 ```
 
-Expected SHA-256 for the supplied v5 file (64,993 bytes):
+Expected SHA-256 for the v5 Scene Thread patch (65,777 bytes):
 
 ```text
-71e55d3a2a87eb0cf9489df39be501921db1c28995a212eda65c892e4032b239
+2fed424ebe80e9052339c7515f1204e55ae3918e453203679cd3fdb9dd172be8
 ```
 
 After an edit, test keyboard access to the skip link, navigation, setup disclosures, and gallery links. Check that the entire cover is visible and the page does not scroll horizontally on phones.

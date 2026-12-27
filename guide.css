@@ -386,9 +386,9 @@ h3 {
   border-radius: 0 0.6rem 0.6rem 0;
 }
 .note img {
-  width: 5.7rem;
-  height: 4.6rem;
-  object-fit: cover;
+  flex: none;
+  width: 4.6rem;
+  height: auto;
   border-radius: 0.45rem;
 }
 .speaker {
@@ -739,7 +739,6 @@ footer {
   }
   .note img {
     width: 3.9rem;
-    height: 3.9rem;
   }
   .note p:last-child {
     font-size: 0.9rem;
